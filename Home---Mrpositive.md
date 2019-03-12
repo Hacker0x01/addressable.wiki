@@ -1,1 +1,1 @@
-Welcome to the addressable wiki! - Mrpositive | POC
+Welcome to the addressable wiki! - Mrpositive | PoC
